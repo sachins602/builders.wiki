@@ -1,0 +1,1 @@
+This wiki will contain all the general knowledge we have amassed as well as instructions on look-and-feel, as well as development environments etc.
